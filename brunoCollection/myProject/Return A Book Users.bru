@@ -1,0 +1,15 @@
+meta {
+  name: Return A Book Users
+  type: http
+  seq: 16
+}
+
+patch {
+  url: {{baseURL}}/books//return
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

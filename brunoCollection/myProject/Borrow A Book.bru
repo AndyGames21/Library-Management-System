@@ -1,0 +1,15 @@
+meta {
+  name: Borrow A Book
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{baseURL}}/borrow
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

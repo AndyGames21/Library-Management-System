@@ -1,0 +1,15 @@
+meta {
+  name: Add A New Book
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseURL}}/books
+  body: json
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Set A Book Availability
+  type: http
+  seq: 15
+}
+
+patch {
+  url: {{baseURL}}/books/1/availability
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "availabiity" : "false"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Get A Particular User
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseURL}}/users/
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

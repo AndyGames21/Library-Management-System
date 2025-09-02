@@ -1,0 +1,21 @@
+meta {
+  name: Update A User
+  type: http
+  seq: 14
+}
+
+patch {
+  url: {{baseURL}}/users/1
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "phoneNumber" : "08003292029"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

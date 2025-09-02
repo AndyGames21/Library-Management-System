@@ -1,0 +1,15 @@
+meta {
+  name: Get All Books
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseURL}}/books
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

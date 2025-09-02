@@ -1,0 +1,15 @@
+meta {
+  name: Get All Borrowed Books And The Borrower Details
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseURL}}/borrowed-books/
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}
