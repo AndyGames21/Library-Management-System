@@ -115,6 +115,7 @@ create table borrowed_books (
     on delete cascade
 );
 ```
+#### You can test out the API endpoints using bruno or postman. But i would recommend bruno since i have included some bruno files in the repository
 
 
 
