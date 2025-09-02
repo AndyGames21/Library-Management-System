@@ -22,8 +22,8 @@ Supports books, users (borrowers), and borrowing/returning operations.
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/library-api.git
-cd library-api
+git clone [https://github.com/AndyGames21/Library-Management-System.git]
+cd Library-Management-System
 ```
 ### 2️⃣ Install dependencies
 ```bash
